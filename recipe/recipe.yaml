@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyccolo
-  version: "0.0.96"
+  version: "0.0.97"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pyccolo-${{ version }}.tar.gz
-  sha256: c12a8014109069eca4a92f93379328cb710200ad3e4a5810eecc2d4c19f76f36
+  sha256: 794f6f6855e5f66b32c2b1549dab0f62aa2276fc11e5eef60b83708a270551cf
 
 build:
   number: 0
